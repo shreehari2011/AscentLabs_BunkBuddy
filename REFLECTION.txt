@@ -1,0 +1,5 @@
+Bunk Buddy is an attendance calculator I built using HTML, CSS, and JavaScript. It calculates the current attendance percentage and tells a student either how many upcoming classes can be safely missed or how many consecutive classes need to be attended to reach the 75% requirement.
+
+One important part was getting the maths right on both sides of the 75% threshold. I used separate calculations for safe bunks and recovery classes, with floor and ceiling operations so the result is a whole number of classes. I also added validation for empty values, negative numbers, decimal inputs, zero total classes, and attended classes greater than total classes.
+
+If I developed it further, I would add an option to set a custom attendance target and allow students to track multiple subjects separately. This project helped me practise DOM updates, form handling, input validation, responsive CSS, and translating a real-world problem into clear JavaScript logic.

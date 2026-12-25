@@ -1,0 +1,14 @@
+I built Bunk Buddy — an attendance calculator for students — as part of Ascent Labs Level 1, Task 2.
+
+Enter the total classes held and classes attended, and Bunk Buddy instantly calculates your attendance percentage. If you're at or above 75%, it shows how many upcoming classes you can safely miss. If you're below 75%, it tells you how many consecutive classes you need to attend to recover to 75%.
+
+Built using HTML, CSS, and vanilla JavaScript, with responsive design and input validation.
+
+This project helped me practise JavaScript calculations, DOM manipulation, form validation, and responsive web design. One key learning was handling the exact 75% boundary correctly using whole-class calculations.
+
+Live demo: [PASTE YOUR GITHUB PAGES URL]
+GitHub repository: [PASTE YOUR REPOSITORY URL]
+
+Thanks to Ascent Labs for the task!
+
+#AscentLabs #WebDevelopment #JavaScript #HTML #CSS #LearningByBuilding
